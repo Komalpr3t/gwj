@@ -1,3 +1,3 @@
 # GitHub Jenkins Webhook
 
-Learning automatic CI/CD pipeline triggering.
+Learning automatic CI/CD pipeline triggering...
